@@ -22,6 +22,8 @@ You should use aspnet45 branch.
 
  It require to add organization account and need to tie it with subscription.
 
+### 2.5. Visual Studio requires LocalDB. What should I do?
+
 3. Visual Studio Online 
 ---
 ### 3.1. I'd like to add sixth member, however it requires standard plan.
