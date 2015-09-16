@@ -24,6 +24,8 @@ You should use aspnet45 branch.
 
 ### 2.3. How do I use xPlat SDK? 
 
+You can refer this document (Sorry, Japanese only) [Azure CLIとChefを始めるためのSubscription関係まとめ](http://qiita.com/TsuyoshiUshio@github/items/27bc5e9d7e93214c01f0). This document explains about how to start Azure CLI include setting of your Subscription)
+
 ### 2.4. xPlat SDK throws error 
 
  It require to add organization account and need to tie it with subscription.
@@ -40,7 +42,22 @@ You need to install Loacal DB. Click following link and click Download then Down
 ---
 ### 3.1. I'd like to add sixth member, however it requires standard plan.
 
+Log in Windows Azure then click Visual Studio Online, then you can create an account for Visual Studio Online.
+If you follow this procedure, your account's subscription will be the same subscription as Windows Azure.
+Which means, you can use Azure Pass as a usage of Visual Studio online. 
+
 ### 3.2. Build on Ubuntu doesn't work.
+
+You can refer [HOL - Parts Unlimited MRP App Continuous Integration with Visual Studio Online Build](https://github.com/Microsoft/PartsUnlimitedMRP/blob/master/docs/HOL_Continuous-Integration-with-Visual-Studio-Online-Build/HOL_Continuous-Integration-with-Visual-Studio-Online-Build.md)
+
+However, you can check these point to handle this problem.
+
+* Have you created Ubuntu build server?
+* Have you started vso agent on Ubuntu build server?
+* VSO > Build Definitions > Edit > General > Default queue should be the ubuntu server's
+* Control panel > Agent pools You can find agent pool and it is colored green with server information
+* Agent Pool name is same as VSO > Build Definitions > Edit > General > Default queue
+* VSO > Build Definitions > Edit > Variables you need set up these. refer  [HOL - Parts Unlimited MRP App Continuous Integration with Visual Studio Online Build](https://github.com/Microsoft/PartsUnlimitedMRP/blob/master/docs/HOL_Continuous-Integration-with-Visual-Studio-Online-Build/HOL_Continuous-Integration-with-Visual-Studio-Online-Build.md) 
 
 
 4. Build Server
