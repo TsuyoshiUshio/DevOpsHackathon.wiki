@@ -64,5 +64,8 @@ However, you can check these point to handle this problem.
 ---
 ### 4.1. How do I invoke `node agent/vsoagent` command as a background process?
 
+Unfortunately, you can't do it right now. However, they plan to create Ubuntu service agent. 
+See [GitHub: Microsoft/vso-agent](https://github.com/Microsoft/vso-agent)
+
 5. Production Server 
 ---
