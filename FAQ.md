@@ -7,6 +7,12 @@ DevOps Hackathon FAQ
 
 ### 1.2. What is new portal?
 
+Microsoft Azure has 2 portals. 1 is current portal. 2 is preview portal which is called new portal.
+
+After login in this current portal [Azure Portal](https://azure.microsoft.com/), Click your e-mail address, then you can find Preview portal link. 
+
+If you want to use [Resource Group](https://azure.microsoft.com/en-us/documentation/articles/resource-group-portal/), you need to use preview portal. 
+
 2. Client 
 ---
 ### 2.1. How do I use git? 
@@ -22,7 +28,13 @@ You should use aspnet45 branch.
 
  It require to add organization account and need to tie it with subscription.
 
+You can refer this document (Sorry, Japanese only) [Azure CLIとChefを始めるためのSubscription関係まとめ](http://qiita.com/TsuyoshiUshio@github/items/27bc5e9d7e93214c01f0). This document explains about how to start Azure CLI include setting of your Subscription)
+
 ### 2.5. Visual Studio requires LocalDB. What should I do?
+
+You need to install Loacal DB. Click following link and click Download then Download LocalDB 64BIT\SqlLocalDB.msi
+
+[Microsoft® SQL Server® 2014 Express](https://www.microsoft.com/en-US/download/details.aspx?id=42299)
 
 3. Visual Studio Online 
 ---
