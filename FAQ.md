@@ -5,6 +5,8 @@ DevOps Hackathon FAQ
 ---
 ### 1.1. How to start Azure using Azure Pass.
 
+You can refer to [Azure Pass step-by-step guide](http://1drv.ms/1LIcy3E) to set up Azure Pass.
+
 ### 1.2. What is new portal?
 
 Microsoft Azure has 2 portals. 1 is current portal. 2 is preview portal which is called new portal.
