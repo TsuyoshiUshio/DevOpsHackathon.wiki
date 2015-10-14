@@ -43,6 +43,12 @@ You need to install Loacal DB. Click following link and click Download then Down
 
 If you want to use AspNet45 branch and windows 10, you may need to download 2012 Express, also you may need to download ENU\x64\SqlLocalDB.MSI.
 
+2.6. I can't get User Telemetry using Application Insight for PartsUnlimited.
+
+First of all you need add Application Insight. Right click on PartsUnlimitedWebsite and add Application Insight.
+Then Visual Studio will add an entry for Web.config and ApplicationInsights.config to your application. Then 
+you can collect telemetry data and can see on your Azure New Portal.
+
 3. Visual Studio Online 
 ---
 ### 3.1. I'd like to add sixth member, however it requires standard plan.
