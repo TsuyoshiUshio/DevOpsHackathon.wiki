@@ -39,6 +39,9 @@ You can refer this document (Sorry, Japanese only) [Azure CLIとChefを始める
 You need to install Loacal DB. Click following link and click Download then Download LocalDB 64BIT\SqlLocalDB.msi
 
 [Microsoft® SQL Server® 2014 Express](https://www.microsoft.com/en-US/download/details.aspx?id=42299)
+[Microsoft® SQL Server® 2012 Express](https://www.microsoft.com/en-us/download/details.aspx?id=29062)
+
+If you want to use AspNet45 branch and windows 10, you may need to download 2012 Express, also you may need to download ENU\x64\SqlLocalDB.MSI.
 
 3. Visual Studio Online 
 ---
