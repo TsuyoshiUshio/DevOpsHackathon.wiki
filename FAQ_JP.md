@@ -5,7 +5,7 @@ DevOpsハッカソン FAQ
 ---
 ### 1.1. Azure Passを使ってAzureをアクティベートするには？
 
-こちらのガイドをご覧ください　（ここに張り付け）
+こちらのガイドをご覧ください　[Visual Studio Online & Azure設定編](https://onedrive.live.com/view.aspx?cid=286f38e26945ae87&page=view&resid=286F38E26945AE87!3057&parId=286F38E26945AE87!2820&authkey=!AF94yD02BzMuf9g&app=PowerPoint)
 
 ### 1.2. New Portalとは何ですか？
 
@@ -18,7 +18,8 @@ Microsoft Azureは現在２つのポータルを持っています。一つ目�
 ---
 ### 2.1. Gitの使い方がわかりません
 
-
+[Gitを使ってみよう](http://wp.yat-net.com/?p=3874)
+[DevOps Hackathon GitHub intrduction](https://onedrive.live.com/view.aspx?cid=286f38e26945ae87&page=view&resid=286F38E26945AE87!2853&parId=286F38E26945AE87!2820&authkey=!AF94yD02BzMuf9g&app=Word)
 ### 2.2. Visual Studio 2015でPartsUnlimitedを動かすには何が必要ですか？
 
 Visual Studio 2015と、Azure SDK 2.7. が必要になります。また、PartsUnlimitedのaspnet45ブランチを使う方がスムーズだと思います。
