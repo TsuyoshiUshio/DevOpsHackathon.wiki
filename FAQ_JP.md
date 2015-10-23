@@ -19,6 +19,7 @@ Microsoft Azureは現在２つのポータルを持っています。一つ目�
 ### 2.1. Gitの使い方がわかりません
 
 [Gitを使ってみよう](http://wp.yat-net.com/?p=3874)
+
 [DevOps Hackathon GitHub intrduction](https://onedrive.live.com/view.aspx?cid=286f38e26945ae87&page=view&resid=286F38E26945AE87!2853&parId=286F38E26945AE87!2820&authkey=!AF94yD02BzMuf9g&app=Word)
 ### 2.2. Visual Studio 2015でPartsUnlimitedを動かすには何が必要ですか？
 
