@@ -56,6 +56,10 @@ Windows10でaspnet45ブランチを使っているときは2012 Expressをダウ
 Windows Azureにログインして、Visual Studio Onlineをクリックします。そして、Visual Studio Onlineにアカウントを追加します。
 この手順にすると、すべてのVisual Studio OnlineのアカウントのサブスクリプションはWindows Azureのサブスクリプションと同じになるので、Azure Passの無料枠で対応できるようになります。
 
+### 3.2. User/Projectにメンバーを追加してもメンバーがプロジェクトを参照できません。
+
+VSOの画面にあるRecent projects & teamsのBrowseを選択していくと自身が所属しているプロジェクトが表示されますので追加的なボタンを押します。
+
 ### 3.2. Ubuntuでのビルドがうまく動きません
 
 このドキュメントを参照しましょう。
